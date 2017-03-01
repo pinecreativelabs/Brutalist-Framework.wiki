@@ -10,6 +10,6 @@ Here is what's planned for coming releases:
 * Glitch effect
 
 ##1.0 (official initial release)
-*Improved documentation
-*Animations
-*Others TBD
+* Improved documentation
+* Animations
+* Others TBD
