@@ -8,4 +8,5 @@ Here is what's planned for coming releases:
 * Baffle bug fix 
 * New Button styles
 * Improvements and enhancements to Revelations
+* New gradients and color combos added to Flavors
 * New FREE templates (TBD)
