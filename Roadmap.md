@@ -1,7 +1,11 @@
 Here is what's planned for coming releases:
 
-### 1.2
-* Add support for sub-levels on Simple Menu
-* More borders and separators
-* Improvements to padding and spacing classes
-* Others to be determined
+### 1.3
+* Improvements to simple menu and sub-level pages
+* Thumbnail image classes
+* Box shadow classes
+* Improvements to spacing classes
+* Baffle bug fix 
+* New Button styles
+* Improvements and enhancements to Revelations
+* New FREE templates (TBD)
