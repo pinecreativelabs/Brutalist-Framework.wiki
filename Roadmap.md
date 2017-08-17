@@ -7,6 +7,8 @@ Here is what's planned for coming releases:
 * Improvements and enhancements to Revelations
 * New "Blink" BFX feature!
 * New transparency classes
+* Text shadows with Flavors support
+* Bevel / Emboss classes
 * Deprecation of pride filter (not very reliable)
 
 ### 1.5
