@@ -1,8 +1,5 @@
 Here is what's planned for coming releases:
 
-### 1.4
-* Form style
-
 ### 1.5
 * Responsive behavior improvements
 * New responsive helpers for specific screen sizes
