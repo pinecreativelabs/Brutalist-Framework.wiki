@@ -5,7 +5,6 @@ Here is what's planned for coming releases:
 * Form style
 * Improvements to spacing classes
 * Improvements and enhancements to Revelations
-* Bevel / Emboss classes
 
 ### 1.5
 * Responsive behavior improvements
