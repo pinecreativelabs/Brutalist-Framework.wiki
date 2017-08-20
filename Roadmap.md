@@ -1,7 +1,6 @@
 Here is what's planned for coming releases:
 
 ### 1.4
-* New Email template!
 * Form style
 
 ### 1.5
