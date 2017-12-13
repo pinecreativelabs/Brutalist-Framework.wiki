@@ -5,3 +5,7 @@ Here is what's planned for coming releases:
 * New responsive helpers for specific screen sizes
 * Form style
 * Others TBD
+
+### 2.0
+* New PHP version
+* New design
