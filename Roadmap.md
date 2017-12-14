@@ -4,7 +4,8 @@ Here is what's planned for coming releases:
 * Responsive behavior improvements
 * New responsive helpers for specific screen sizes
 * Form style
-* Others TBD
+* Responsive tables
+* New BUTCH classes and improvements
 
 ### 2.0
 * New PHP version
