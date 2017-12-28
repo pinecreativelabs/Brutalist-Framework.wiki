@@ -6,6 +6,7 @@ Here is what's planned for coming releases:
 * New 3D text effect
 * Responsive tables
 * New BUTCH classes and improvements
+* New content scroller (vertical up or down)
 
 ### 1.6
 * New responsive helpers for specific screen sizes
