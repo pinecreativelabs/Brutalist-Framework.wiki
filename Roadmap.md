@@ -2,7 +2,6 @@ Here is what's planned for coming releases:
 
 ### 1.5
 * Form style
-* New button styles
 * New 3D text effect
 * Responsive tables
 * New BUTCH classes and improvements
