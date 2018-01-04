@@ -4,7 +4,6 @@ Here is what's planned for coming releases:
 * Responsive tables
 * New BUTCH classes and improvements
 * New content scroller (vertical up or down, horizontal left or right)
-* Animated background gradients
 
 ### 1.6
 * New responsive helpers for specific screen sizes
