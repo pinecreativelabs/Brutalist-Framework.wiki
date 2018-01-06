@@ -1,7 +1,6 @@
 Here is what's planned for coming releases:
 
 ### 1.5
-* Responsive tables
 * New BUTCH classes and improvements
 * New content scroller (vertical up or down, horizontal left or right)
 
