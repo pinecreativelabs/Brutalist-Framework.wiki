@@ -1,11 +1,6 @@
 Here is what's planned for coming releases:
 
-### 1.8
-* New BFX animation classes
-* Improvements to various BUTCH classes
-* New rotating text (BFX)
-
-### 1.9
+### 1.9 (Legacy HTML-only version)
 * Ajaxed content
 
 ### 2.0
