@@ -1,4 +1,4 @@
-Brutalist Framework version 2.0 is coming, and a lot is coming!
+Brutalist Framework version 2.0 is coming! Here's what will be new.
 
 ### Re-written in PHP
 * Complete re-structure of core
