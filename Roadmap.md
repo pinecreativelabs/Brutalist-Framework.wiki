@@ -1,7 +1,18 @@
-Here is what's planned for coming releases:
+Brutalist Framework version 2.0 is coming, and a lot is coming!
 
-### 1.9 (Legacy HTML-only version)
+### Re-written in PHP
+* Complete re-structure of core
 * Ajaxed content
+* Form processing script
+* Modular content
 
-### 2.0
-* PHP version
+### Modules
+* Daily (scheduled) content
+* Slider
+* Blog Post
+* Others TBD
+
+### eCommerce
+* Basic AJAX shopping cart
+* PayPal payment gateway
+* Product block
