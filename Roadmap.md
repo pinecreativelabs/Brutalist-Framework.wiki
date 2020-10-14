@@ -3,6 +3,9 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 
 ## Core
 * Add new directional icons to bIcons 
+* Shorten various class names throughout all components
+* Infinity scroller 
+* Form validation
 
 ## BELL
 None yet.
