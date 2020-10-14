@@ -1,18 +1,8 @@
-Brutalist Framework version 2.0 is coming! Here's what will be new.
+# What's coming in 2.2?
+Here is a comprehensive list of proposed enhancements, features, and bug fixes. This list is subject to change as development progresses.
 
-### Re-written in PHP
-* Complete re-structure of core
-* Ajaxed content
-* Form processing script
-* Modular content
+## Core
 
-### Modules
-* Daily (scheduled) content
-* Slider
-* Blog Post
-* Others TBD
+## BELL
 
-### eCommerce
-* Basic AJAX shopping cart
-* PayPal payment gateway
-* Product block
+## Boilerplates
