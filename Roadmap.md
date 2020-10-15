@@ -20,3 +20,4 @@ We're in the early stages of building a PHP version, dubbed Brutalist PHramework
 * Ajax-based content loader
 * Basic form processor 
 * Configure site-wide variables
+* CRUD editor for json and / or xml data 
