@@ -1,16 +1,22 @@
 # What's coming in 2.2?
 Here is a comprehensive list of proposed enhancements, features, and bug fixes. This list is subject to change as development progresses.
 
-## Core
+### Core
 * Add new directional icons to bIcons 
 * Shorten various class names throughout all components
 * Infinity scroller 
 * Form validation
 * Color adapter
 
-## BELL
+### BELL
 None yet.
 
-## Boilerplates
+### Boilerplates
 * New Commerce Catalog template
 * New Media Gallery template
+
+## PHP Version
+We're in the early stages of building a PHP version, dubbed Brutalist PHramework. A few proposed features:
+* Ajax-based content loader
+* Basic form processor 
+* Configure site-wide variables
