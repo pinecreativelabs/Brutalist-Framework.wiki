@@ -7,6 +7,7 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 * Infinity scroller 
 * Form validation
 * Color adapter
+* Fullscreen launcher
 
 ### BELL
 None yet.
