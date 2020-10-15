@@ -6,6 +6,7 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 * Shorten various class names throughout all components
 * Infinity scroller 
 * Form validation
+* Color adapter
 
 ## BELL
 None yet.
