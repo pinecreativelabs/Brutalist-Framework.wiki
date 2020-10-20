@@ -10,7 +10,7 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 * Fullscreen launcher
 
 ### BELL
-None yet.
+* Font-family pack
 
 ### Boilerplates
 * New Commerce Catalog template
