@@ -9,9 +9,11 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 * Fullscreen launcher
 * bIcon sizes
 * Make thumbnail sizes more responsive / fluid
+* Move jquery-dependent functions into BELL
 
 ### BELL
-* Font-family pack
+* Font-family extension pack
+* Move non-dependent items into core
 
 ### Boilerplates
 * New Commerce Catalog template
