@@ -7,7 +7,6 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 * Form validation
 * Color adapter (?)
 * Fullscreen launcher
-* bIcon sizes
 * Make thumbnail sizes more responsive / fluid
 * Move jquery-dependent functions into BELL
 
