@@ -9,6 +9,7 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 * Fullscreen launcher
 * Make thumbnail sizes more responsive / fluid
 * Move jquery-dependent functions into BELL
+* Deprecation of Fittext; replace with pure CSS fluid-text classes
 
 ### BELL
 * Font-family extension pack
