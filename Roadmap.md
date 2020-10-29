@@ -2,8 +2,7 @@
 Here is a comprehensive list of proposed enhancements, features, and bug fixes. This list is subject to change as development progresses.
 
 ### Core 
-* Shorten various class names throughout all components
-* Infinity scroller and lazy loader 
+* Shorten various class names throughout all components 
 * Form validation (?)
 * Color adapter (?)
 * Fullscreen launcher
@@ -22,6 +21,7 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 ## PHP Version
 We're in the early stages of building a PHP version, dubbed Brutalist PHramework. A few proposed features:
 * Ajax-based content loader
+* Infinity scroller and lazy loader
 * Basic form processor 
 * Configure site-wide variables
 * CRUD editor for json and / or xml data 
