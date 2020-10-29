@@ -3,13 +3,13 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 
 ### Core 
 * Shorten various class names throughout all components
-* Infinity scroller 
-* Form validation
+* Infinity scroller and lazy loader 
+* Form validation (?)
 * Color adapter (?)
 * Fullscreen launcher
 * Make thumbnail sizes more responsive / fluid
-* Move jquery-dependent functions into BELL
-* Deprecation of Fittext; replace with pure CSS fluid-text classes
+* Replace fittext with dependency-free version
+* New fluid-size text classes
 
 ### BELL
 * Font-family extension pack
