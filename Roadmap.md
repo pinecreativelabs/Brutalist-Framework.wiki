@@ -7,7 +7,6 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 * Color adapter (?)
 * Fullscreen launcher
 * Make thumbnail sizes more responsive / fluid
-* Replace fittext with dependency-free version
 * New fluid-size text classes
 
 ### BELL
