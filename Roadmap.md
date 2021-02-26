@@ -1,20 +1,14 @@
-# What's coming in 2.2?
+# What's coming in 2.3?
 Here is a comprehensive list of proposed enhancements, features, and bug fixes. This list is subject to change as development progresses.
 
 ### Core 
-* Shorten various class names throughout all components 
-* Form validation (?)
-* Color adapter (?)
-* Fullscreen launcher
-* Make thumbnail sizes more responsive / fluid
-
-### BELL
-* Font-family extension pack
-* Move non-dependent items into core
+* Improvements to form validation
+* Font-family pack (self-contained special fonts), to be added as a BELL component
+* Updates to bIcons
+* Continue segregation of jquery-dependent components
 
 ### Boilerplates
-* New Commerce Catalog template
-* New Media Gallery template
+* Boilerplates will be removed from the core package and have their own repositories 
 
 ## PHP Version
 We're in the early stages of building a PHP version, dubbed Brutalist PHramework. A few proposed features:
