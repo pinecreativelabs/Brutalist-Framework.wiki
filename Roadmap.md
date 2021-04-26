@@ -4,14 +4,15 @@ Here is a comprehensive list of proposed enhancements, features, and bug fixes. 
 ### Core 
 * CSS variables for various elements
 * Improvements to form validation
-* Font-family pack (self-contained special fonts), to be added as a BELL component
 * Updates to bIcons
 * Continue segregation of jquery-dependent components 
 
-## PHP Version
-We're in the early stages of building a PHP version, which will be version 3, with a BETA available late 2021. A few proposed features:
-* Ajax-based content loader
-* Infinity scroller and lazy loader
+***
+
+# Version 3
+We're in the early stages of planning a PHP-based version, with a BETA available late 2021. It will be a modular progressive web app (PWA) framework. Tentatively, some proposed features include:
+* Ajax-based content
 * Basic form processor 
 * Configure site-wide variables
-* CRUD editor for json and / or xml data 
+* CRUD editor for json, xml, and SQL databases 
+* Commerce module (Paypal cart, other marketing-related functionality) 
