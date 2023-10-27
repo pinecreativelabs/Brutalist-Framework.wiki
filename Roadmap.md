@@ -9,7 +9,7 @@ Version 3.1 will focus on additional PHP functionality, primarily with the MOLDS
 
 ***
 # Version 3.2
-Version 3.2 will have more of a focus on design and layout options, and introduction of JSON and SQL data. This may include: 
+Version 3.2 will have more of a focus on design and layout options, and the introduction of JSON and SQL data. This may include: 
 * Template options for various Boards 
 * Templates based on JSON data
 * SQL database connector 
