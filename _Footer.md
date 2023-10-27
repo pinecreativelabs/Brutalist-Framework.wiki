@@ -1,1 +1,1 @@
-![BF Cover](http://www.brutalistframework.com/core/files/images/bf-cover.jpg)
+![BF Cover](https://www.brutalistframework.com/core/files/images/bf-cover.jpg)
