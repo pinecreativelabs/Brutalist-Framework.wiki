@@ -1,8 +1,15 @@
-# Version 3
-Version 3 is now in active development, and a BETA is on the way. An overview of features include:
-* Written in basic PHP
-* Flat-file data system using XML and CSV / TXT files 
-* Configure site-wide variables
-* CRUD editor
-* Lightweight login portal with ability for users to register (if enabled)
-* Much more!
+# Version 3.1
+Version 3.1 will focus on additional PHP functionality, primarily with the MOLDS section. The main priority features of focus:
+* User login portal (using CSV data)
+* File uploader
+* CRUD editor (CSV / TXT files)
+* Instant search (based on XML or CSV data)
+* Audio & Video boards
+* Forms (basic data collection)
+
+***
+# Version 3.2
+Version 3.2 will have more of a focus on design and layout options, and introduction of JSON and SQL data. This may include: 
+* Template options for various Boards 
+* Templates based on JSON data
+* SQL database connector 
