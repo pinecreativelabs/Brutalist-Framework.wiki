@@ -8,9 +8,10 @@ Version 3.1 will focus on additional PHP functionality, primarily with the MOLDS
 * Forms (basic data collection)
 
 Other enhancements:
-* Preloaders (BUIX)
+* Preloaders (BUIX; specify as a PHP variable)
 * Instant Search implementation for bIcons
 * New option to include Blueprint Grid as a CSS resource
+* Various other enhancements and optimizations to PHP core 
 
 ***
 # Version 3.2
