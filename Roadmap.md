@@ -7,6 +7,11 @@ Version 3.1 will focus on additional PHP functionality, primarily with the MOLDS
 * Audio & Video boards
 * Forms (basic data collection)
 
+Other enhancements:
+* Preloaders (BUIX)
+* Instant Search implementation for bIcons
+* New option to include Blueprint Grid as a CSS resource
+
 ***
 # Version 3.2
 Version 3.2 will have more of a focus on design and layout options, and the introduction of JSON and SQL data. This may include: 
