@@ -7,6 +7,7 @@ Version 3.1 will focus on additional PHP functionality, primarily with the MOLDS
 * Audio & Video boards
 * Forms (basic data collection)
 * Sitemap.xml generator 
+* PHP & server environment info (BEKAH enhancement)
 
 Other enhancements:
 * Preloaders (BUIX; specify as a PHP variable)
