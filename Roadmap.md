@@ -6,6 +6,7 @@ Version 3.1 will focus on additional PHP functionality, primarily with the MOLDS
 * Instant search (based on XML or CSV data)
 * Audio & Video boards
 * Forms (basic data collection)
+* Sitemap.xml generator 
 
 Other enhancements:
 * Preloaders (BUIX; specify as a PHP variable)
