@@ -1,15 +1,15 @@
 # Version 3.1
-Version 3.1 will focus on additional PHP functionality, primarily with the MOLDS section. The main priority features of focus:
-* User login portal (using CSV data)
+Version 3.1 will focus on a full integration of BOS, the back-end admin dashboard from our Brutal CMS project. This integration will provide the following functionality: 
+* User login portal with user management (based on CSV data)
 * File uploader
-* CRUD editor (CSV / TXT files)
+* CRUD editor (csv, txt files)
+
+Other enhancements:
 * Instant search (based on XML or CSV data)
 * Audio & Video boards
 * Forms (basic data collection)
 * Sitemap.xml generator 
 * PHP & server environment info (BEKAH enhancement)
-
-Other enhancements:
 * Preloaders (BUIX; specify as a PHP variable)
 * Instant Search implementation for bIcons
 * New option to include Blueprint Grid as a CSS resource
