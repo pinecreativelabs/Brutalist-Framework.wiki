@@ -1,6 +1,7 @@
 # Version 3.0.3
 Version 3.0.3 will be a maintenance release that will include the following updates (in preparation for 3.1): 
 * Improved support (bug fixes) for PHP 7.1 and newer
+* File structure update
 * Introduction of 3 new CORE components: BUFF, FUX, Grids 
 * Minor design updates
 * Other minor updates to various CORE elements
