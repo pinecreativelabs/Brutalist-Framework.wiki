@@ -1,10 +1,3 @@
-# Version 3.0.3
-Version 3.0.3 will be a maintenance release that will include the following updates (in preparation for 3.1): 
-* File structure update
-* Introduction of 3 new CORE components: BUFF, FUX, Grids 
-* Minor design updates
-* Other minor updates to various CORE elements
-
 # Version 3.1
 Version 3.1 will focus on a full integration of BOS, the back-end admin dashboard from our Brutal CMS project. This integration will provide the following functionality: 
 * User login portal with user management (based on CSV data)
