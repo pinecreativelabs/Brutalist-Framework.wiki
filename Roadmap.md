@@ -1,4 +1,12 @@
 # Version 3.1
+Version 3.1 will be split into two build versions: **static** or **dynamic**. 
+
+### Static Version: 
+This will be the HTML-only version which contains the core CSS and javascript components. 
+
+### Dynamic Version (a.k.a. _Brutal CMS_):
+This will be the PHP-based version, which will include a databaseless / flat-file back-end portal ("BOS") that will multiple users to manage content data. 
+
 Version 3.1 will integrate 'BOS', a backend databaseless portal, which will have the following modules: 
 * SAD (system admin dashboard - site configuration)
 * PAD (profile admin dashboard - user management)
