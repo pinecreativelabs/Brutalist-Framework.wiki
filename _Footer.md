@@ -1,1 +1,1 @@
-![BF Cover](https://www.brutalistframework.com/app/files/images/bf-social-tile.jpg)
+![BF Cover](https://www.brutalistframework.com/core/files/images/bf-social-tile.jpg)
