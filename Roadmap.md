@@ -1,6 +1,5 @@
-# Static CORE Version 2.7
-Version 2.7 will bring back a few elements from older versions, with improvements:
-* Mega-Menu 
-* Instant search interface
-* Boilerplate templates 
-* Other minor updates TBD
+# Static CORE Version 2.8
+Proposed changes for the static CORE in 2.8 include:
+* Clean-up and re-organization of bIcons library with many additions 
+* Improvements to Blueprint Grid
+* Other changes TBD
